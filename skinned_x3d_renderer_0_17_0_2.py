@@ -648,12 +648,7 @@ if __name__ == "__main__":
         "eric5",
         "JoeSkinTexcoordDisplacerKickUpdate2",
         "JinHumanoidMinus1",
-        # "JinHumanoidMinus2",
-        # "walking_man_gemini3",
-        # "walking_man_gemini",
-        # "walking_man",
-        # "walking_man_cc_test",
-        # "JoeDemo5JoeSkin5a",
+        "JoeDemo5JoeSkin5a",
     ]
 
     for name in scene_files:

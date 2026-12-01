@@ -388,8 +388,12 @@ if __name__ == "__main__":
     try:
         from walking_man_gemini3 import X3D0 as scene_to_render
         print("Rendering scene from 'walking_man_gemini3.py'...")
+        #from JinScaledV2L1LOA4Markers11eJoe2Demo5SkinNoSkin3 import X3D0 as scene_to_render
+        #print("Rendering scene from 'JinScaledV2L1LOA4Markers11eJoe2Demo5SkinNoSkin3.py'...")
         #from JinLOA1 import X3D0 as scene_to_render
         #print("Rendering scene from 'JinLOA1.py'...")
+        #from JinHumanoidMinus1 import X3D0 as scene_to_render
+        #print("Rendering scene from 'JinHumanoidMinus1.py'...")
     except ImportError as e:
         print(f"Could not import scene file ({e}). Ensure it is in the same directory.")
         scene_to_render = x3d.X3D(Scene=x3d.Scene(children=[x3d.Viewpoint()]))

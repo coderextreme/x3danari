@@ -565,10 +565,12 @@ class InteractiveAnariRenderer:
 # --- Main execution block ---
 if __name__ == "__main__":
     try:
-        #from walking_man_gemini3 import X3D0 as scene_to_render
-        #print("Rendering scene from 'walking_man_gemini3.py'...")
-        from JinLOA1 import X3D0 as scene_to_render
-        print("Rendering scene from 'JinLOA1.py'...")
+        from walking_man_gemini3 import X3D0 as scene_to_render
+        print("Rendering scene from 'walking_man_gemini3.py'...")
+        #from JinScaledV2L1LOA4Markers11eJoe2Demo5SkinNoSkin3 import X3D0 as scene_to_render
+        #print("Rendering scene from 'JinScaledV2L1LOA4Markers11eJoe2Demo5SkinNoSkin3.py'...")
+        #from JinLOA4Animated import X3D0 as scene_to_render
+        #print("Rendering scene from 'JinLOA4Animated.py'...")
         #from JinHumanoidMinus2 import X3D0 as scene_to_render
         #print("Rendering scene from 'JinHumanoidMinus2.py'...")
     except ImportError as e:
