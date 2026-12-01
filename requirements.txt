@@ -29,6 +29,6 @@ requests==2.34.2
 typing_extensions==4.16.0
 tzdata==2026.6
 urllib3==2.8.0
-x3d==4.0.64.4
+x3d==4.0.65.8
 xmlschema==4.3.2
 yarl==1.25.1
