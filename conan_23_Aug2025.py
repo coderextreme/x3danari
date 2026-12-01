@@ -5394,9 +5394,9 @@ Shape907.DEF = "BeltShapeDeformed"
 Shape907.bboxSize = [47.42482,30.46339,49.29024]
 Shape907.bboxCenter = [0.2512903,74.94715,10.35926]
 Appearance908 = x3d.Appearance()
-Appearance908.DEF = "model:blinn3SG24"
+Appearance908.DEF = "model_blinn3SG24"
 Material909 = x3d.Material()
-Material909.DEF = "model:Accesories_blinn"
+Material909.DEF = "model_Accesories_blinn"
 Material909.ambientIntensity = 0.8
 Material909.diffuseColor = [1,1,1]
 Material909.diffuseTextureMapping = "model:file4_model:place2dTexture4"
@@ -5405,46 +5405,46 @@ Material909.specularTextureMapping = "model:file6_model:place2dTexture6"
 Material909.occlusionStrength = 0.8345864
 Material909.normalTextureMapping = "model:file5_model:place2dTexture5"
 ImageTexture910 = x3d.ImageTexture()
-ImageTexture910.DEF = "model:file4"
+ImageTexture910.DEF = "model_file4"
 ImageTexture910.url = ["Accessories_Color.jpg","images/Accessories_Color.jpg","https://vr.csgrid.org/x3dom/images/Accessories_Color.jpg"]
 
 Material909.diffuseTexture = ImageTexture910
 ImageTexture911 = x3d.ImageTexture()
-ImageTexture911.DEF = "model:file6"
+ImageTexture911.DEF = "model_file6"
 ImageTexture911.url = ["Accessories_Spec.jpg","images/Accessories_Spec.jpg","https://vr.csgrid.org/x3dom/images/Accessories_Spec.jpg"]
 
 Material909.specularTexture = ImageTexture911
 ImageTexture912 = x3d.ImageTexture()
-ImageTexture912.DEF = "model:file7"
+ImageTexture912.DEF = "model_file7"
 ImageTexture912.url = ["Accessories_Gloss.jpg","images/Accessories_Gloss.jpg","https://vr.csgrid.org/x3dom/images/Accessories_Gloss.jpg"]
 
 Material909.shininessTexture = ImageTexture912
 ImageTexture913 = x3d.ImageTexture()
-ImageTexture913.DEF = "model:file5"
+ImageTexture913.DEF = "model_file5"
 ImageTexture913.url = ["Accessories_normal.jpg","images/Accessories_normal.jpg","https://vr.csgrid.org/x3dom/images/Accessories_normal.jpg"]
 
 Material909.normalTexture = ImageTexture913
 
 Appearance908.material = Material909
 MultiTextureTransform914 = x3d.MultiTextureTransform()
-MultiTextureTransform914.DEF = "model:Accesories_blinn_MTT"
+MultiTextureTransform914.DEF = "model_Accesories_blinn_MTT"
 TextureTransform915 = x3d.TextureTransform()
-TextureTransform915.DEF = "model:place2dTexture4"
+TextureTransform915.DEF = "model_place2dTexture4"
 TextureTransform915.mapping = "model:file4_model:place2dTexture4"
 
 MultiTextureTransform914.textureTransform.append(TextureTransform915)
 TextureTransform916 = x3d.TextureTransform()
-TextureTransform916.DEF = "model:place2dTexture5"
+TextureTransform916.DEF = "model_place2dTexture5"
 TextureTransform916.mapping = "model:file5_model:place2dTexture5"
 
 MultiTextureTransform914.textureTransform.append(TextureTransform916)
 TextureTransform917 = x3d.TextureTransform()
-TextureTransform917.DEF = "model:place2dTexture6"
+TextureTransform917.DEF = "model_place2dTexture6"
 TextureTransform917.mapping = "model:file6_model:place2dTexture6"
 
 MultiTextureTransform914.textureTransform.append(TextureTransform917)
 TextureTransform918 = x3d.TextureTransform()
-TextureTransform918.DEF = "model:place2dTexture7"
+TextureTransform918.DEF = "model_place2dTexture7"
 TextureTransform918.mapping = "model:file7_model:place2dTexture7"
 
 MultiTextureTransform914.textureTransform.append(TextureTransform918)
@@ -5496,7 +5496,7 @@ Shape926.DEF = "LowerCoverShapeDeformed"
 Shape926.bboxSize = [58.59891,40.45334,49.18341]
 Shape926.bboxCenter = [-0.5613699,58.56161,5.034237]
 Appearance927 = x3d.Appearance()
-Appearance927.USE = "model:blinn3SG24"
+Appearance927.USE = "model_blinn3SG24"
 
 Shape926.appearance = Appearance927
 IndexedFaceSet928 = x3d.IndexedFaceSet()
@@ -5543,7 +5543,7 @@ Shape935.DEF = "StrapShapeDeformed"
 Shape935.bboxSize = [69.8989,68.23779,61.34418]
 Shape935.bboxCenter = [-14.00893,108.7941,1.020739]
 Appearance936 = x3d.Appearance()
-Appearance936.USE = "model:blinn3SG24"
+Appearance936.USE = "model_blinn3SG24"
 
 Shape935.appearance = Appearance936
 IndexedFaceSet937 = x3d.IndexedFaceSet()
@@ -5590,9 +5590,9 @@ Shape944.DEF = "BodyShapeDeformed"
 Shape944.bboxSize = [111.1241,179.6347,66.88932]
 Shape944.bboxCenter = [0,89.49906,-2.849308]
 Appearance945 = x3d.Appearance()
-Appearance945.DEF = "model:blinn1SG18"
+Appearance945.DEF = "model_blinn1SG18"
 Material946 = x3d.Material()
-Material946.DEF = "model:body_blinn"
+Material946.DEF = "model_body_blinn"
 Material946.ambientIntensity = 1
 Material946.diffuseColor = [1,1,1]
 Material946.diffuseTextureMapping = "model:file1_model:place2dTexture1"
@@ -5602,36 +5602,36 @@ Material946.shininess = 0.6466519
 Material946.occlusionStrength = 0.5037594
 Material946.normalTextureMapping = "model:file3_model:place2dTexture3"
 ImageTexture947 = x3d.ImageTexture()
-ImageTexture947.DEF = "model:file1"
+ImageTexture947.DEF = "model_file1"
 ImageTexture947.url = ["Body_Color.jpg","images/Body_Color.jpg","https://vr.csgrid.org/x3dom/images/Body_Color.jpg"]
 
 Material946.diffuseTexture = ImageTexture947
 ImageTexture948 = x3d.ImageTexture()
-ImageTexture948.DEF = "model:file2"
+ImageTexture948.DEF = "model_file2"
 ImageTexture948.url = ["Body_Spec.jpg","images/Body_Spec.jpg","https://vr.csgrid.org/x3dom/images/Body_Spec.jpg"]
 
 Material946.specularTexture = ImageTexture948
 ImageTexture949 = x3d.ImageTexture()
-ImageTexture949.DEF = "model:file3"
+ImageTexture949.DEF = "model_file3"
 ImageTexture949.url = ["Body_Normal.jpg","images/Body_Normal.jpg","https://vr.csgrid.org/x3dom/images/Body_Normal.jpg"]
 
 Material946.normalTexture = ImageTexture949
 
 Appearance945.material = Material946
 MultiTextureTransform950 = x3d.MultiTextureTransform()
-MultiTextureTransform950.DEF = "model:body_blinn_MTT"
+MultiTextureTransform950.DEF = "model_body_blinn_MTT"
 TextureTransform951 = x3d.TextureTransform()
-TextureTransform951.DEF = "model:place2dTexture1"
+TextureTransform951.DEF = "model_place2dTexture1"
 TextureTransform951.mapping = "model:file1_model:place2dTexture1"
 
 MultiTextureTransform950.textureTransform.append(TextureTransform951)
 TextureTransform952 = x3d.TextureTransform()
-TextureTransform952.DEF = "model:place2dTexture3"
+TextureTransform952.DEF = "model_place2dTexture3"
 TextureTransform952.mapping = "model:file3_model:place2dTexture3"
 
 MultiTextureTransform950.textureTransform.append(TextureTransform952)
 TextureTransform953 = x3d.TextureTransform()
-TextureTransform953.DEF = "model:place2dTexture2"
+TextureTransform953.DEF = "model_place2dTexture2"
 TextureTransform953.mapping = "model:file2_model:place2dTexture2"
 
 MultiTextureTransform950.textureTransform.append(TextureTransform953)
@@ -5683,7 +5683,7 @@ Shape961.DEF = "AnkletLShapeDeformed"
 Shape961.bboxSize = [21.04027,8.737222,22.96998]
 Shape961.bboxCenter = [-13.63201,16.33789,2.780034]
 Appearance962 = x3d.Appearance()
-Appearance962.USE = "model:blinn3SG24"
+Appearance962.USE = "model_blinn3SG24"
 
 Shape961.appearance = Appearance962
 IndexedFaceSet963 = x3d.IndexedFaceSet()
@@ -5730,7 +5730,7 @@ Shape970.DEF = "SandelLShapeDeformed"
 Shape970.bboxSize = [23.8165,11.66176,37.98638]
 Shape970.bboxCenter = [-14.40368,4.674126,10.85133]
 Appearance971 = x3d.Appearance()
-Appearance971.USE = "model:blinn3SG24"
+Appearance971.USE = "model_blinn3SG24"
 
 Shape970.appearance = Appearance971
 IndexedFaceSet972 = x3d.IndexedFaceSet()
@@ -5777,7 +5777,7 @@ Shape979.DEF = "ShoulderCoverShapeDeformed"
 Shape979.bboxSize = [40.20417,67.78084,57.17989]
 Shape979.bboxCenter = [-42.23219,111.8413,-6.229947]
 Appearance980 = x3d.Appearance()
-Appearance980.USE = "model:blinn3SG24"
+Appearance980.USE = "model_blinn3SG24"
 
 Shape979.appearance = Appearance980
 IndexedFaceSet981 = x3d.IndexedFaceSet()
@@ -5824,7 +5824,7 @@ Shape988.DEF = "NecklessShapeDeformed"
 Shape988.bboxSize = [64.63995,48.78515,65.15945]
 Shape988.bboxCenter = [4.142704,127.3255,0.725729]
 Appearance989 = x3d.Appearance()
-Appearance989.USE = "model:blinn3SG24"
+Appearance989.USE = "model_blinn3SG24"
 
 Shape988.appearance = Appearance989
 IndexedFaceSet990 = x3d.IndexedFaceSet()
@@ -5871,7 +5871,7 @@ Shape997.DEF = "SkullShapeDeformed"
 Shape997.bboxSize = [33.10143,58.51221,48.45078]
 Shape997.bboxCenter = [-60.43391,119.1971,-8.354935]
 Appearance998 = x3d.Appearance()
-Appearance998.USE = "model:blinn3SG24"
+Appearance998.USE = "model_blinn3SG24"
 
 Shape997.appearance = Appearance998
 IndexedFaceSet999 = x3d.IndexedFaceSet()
@@ -5918,7 +5918,7 @@ Shape1006.DEF = "BracerShapeDeformed"
 Shape1006.bboxSize = [33.03977,31.14972,38.80742]
 Shape1006.bboxCenter = [-40.60404,64.89023,-6.501918]
 Appearance1007 = x3d.Appearance()
-Appearance1007.USE = "model:blinn3SG24"
+Appearance1007.USE = "model_blinn3SG24"
 
 Shape1006.appearance = Appearance1007
 IndexedFaceSet1008 = x3d.IndexedFaceSet()
@@ -5965,7 +5965,7 @@ Shape1015.DEF = "TeethUpperShapeDeformed"
 Shape1015.bboxSize = [27.49092,9.033997,21.13814]
 Shape1015.bboxCenter = [0,152.3497,14.02219]
 Appearance1016 = x3d.Appearance()
-Appearance1016.USE = "model:blinn1SG18"
+Appearance1016.USE = "model_blinn1SG18"
 
 Shape1015.appearance = Appearance1016
 IndexedFaceSet1017 = x3d.IndexedFaceSet()
@@ -6012,7 +6012,7 @@ Shape1024.DEF = "ToungeShapeDeformed"
 Shape1024.bboxSize = [20.14618,13.43848,19.7471]
 Shape1024.bboxCenter = [0,144.4852,10.33524]
 Appearance1025 = x3d.Appearance()
-Appearance1025.USE = "model:blinn1SG18"
+Appearance1025.USE = "model_blinn1SG18"
 
 Shape1024.appearance = Appearance1025
 IndexedFaceSet1026 = x3d.IndexedFaceSet()
@@ -6059,7 +6059,7 @@ Shape1033.DEF = "TeethLowerShapeDeformed"
 Shape1033.bboxSize = [27.91302,9.946106,19.49722]
 Shape1033.bboxCenter = [0,145.9547,15.42145]
 Appearance1034 = x3d.Appearance()
-Appearance1034.USE = "model:blinn1SG18"
+Appearance1034.USE = "model_blinn1SG18"
 
 Shape1033.appearance = Appearance1034
 IndexedFaceSet1035 = x3d.IndexedFaceSet()
@@ -6106,7 +6106,7 @@ Shape1042.DEF = "HairShapeDeformed"
 Shape1042.bboxSize = [14.53595,33.97607,58.74628]
 Shape1042.bboxCenter = [-0.080585,183.526,4.695021]
 Appearance1043 = x3d.Appearance()
-Appearance1043.USE = "model:blinn1SG18"
+Appearance1043.USE = "model_blinn1SG18"
 
 Shape1042.appearance = Appearance1043
 IndexedFaceSet1044 = x3d.IndexedFaceSet()
@@ -6153,7 +6153,7 @@ Shape1051.DEF = "EyeRShapeDeformed"
 Shape1051.bboxSize = [5.472089,5.475922,5.238008]
 Shape1051.bboxCenter = [-6.512014,160.7378,18.77048]
 Appearance1052 = x3d.Appearance()
-Appearance1052.USE = "model:blinn1SG18"
+Appearance1052.USE = "model_blinn1SG18"
 
 Shape1051.appearance = Appearance1052
 IndexedFaceSet1053 = x3d.IndexedFaceSet()
@@ -6200,7 +6200,7 @@ Shape1060.DEF = "EyeLShapeDeformed"
 Shape1060.bboxSize = [5.472089,5.475922,5.238008]
 Shape1060.bboxCenter = [6.512014,160.7378,18.77048]
 Appearance1061 = x3d.Appearance()
-Appearance1061.USE = "model:blinn1SG18"
+Appearance1061.USE = "model_blinn1SG18"
 
 Shape1060.appearance = Appearance1061
 IndexedFaceSet1062 = x3d.IndexedFaceSet()
@@ -6247,7 +6247,7 @@ Shape1069.DEF = "eyeBrowLShapeDeformed"
 Shape1069.bboxSize = [14.21361,11.72699,8.653259]
 Shape1069.bboxCenter = [8.192784,165.5019,20.95779]
 Appearance1070 = x3d.Appearance()
-Appearance1070.USE = "model:blinn1SG18"
+Appearance1070.USE = "model_blinn1SG18"
 
 Shape1069.appearance = Appearance1070
 IndexedFaceSet1071 = x3d.IndexedFaceSet()
@@ -6294,7 +6294,7 @@ Shape1078.DEF = "eyeBrowRShapeDeformed"
 Shape1078.bboxSize = [14.45537,11.39314,8.676289]
 Shape1078.bboxCenter = [-8.332846,165.7762,20.79661]
 Appearance1079 = x3d.Appearance()
-Appearance1079.USE = "model:blinn1SG18"
+Appearance1079.USE = "model_blinn1SG18"
 
 Shape1078.appearance = Appearance1079
 IndexedFaceSet1080 = x3d.IndexedFaceSet()
@@ -6341,7 +6341,7 @@ Shape1087.DEF = "BandagesShapeDeformed"
 Shape1087.bboxSize = [28.98946,30.22271,35.70512]
 Shape1087.bboxCenter = [38.95287,67.9808,-6.715477]
 Appearance1088 = x3d.Appearance()
-Appearance1088.USE = "model:blinn3SG24"
+Appearance1088.USE = "model_blinn3SG24"
 
 Shape1087.appearance = Appearance1088
 IndexedFaceSet1089 = x3d.IndexedFaceSet()
@@ -6388,7 +6388,7 @@ Shape1096.DEF = "AnkletRShapeDeformed"
 Shape1096.bboxSize = [21.01349,9.550364,23.0262]
 Shape1096.bboxCenter = [13.52019,16.24213,2.439451]
 Appearance1097 = x3d.Appearance()
-Appearance1097.USE = "model:blinn3SG24"
+Appearance1097.USE = "model_blinn3SG24"
 
 Shape1096.appearance = Appearance1097
 IndexedFaceSet1098 = x3d.IndexedFaceSet()
@@ -6435,7 +6435,7 @@ Shape1105.DEF = "SandalRShapeDeformed"
 Shape1105.bboxSize = [23.8165,11.66176,37.98638]
 Shape1105.bboxCenter = [14.40368,4.674126,10.85133]
 Appearance1106 = x3d.Appearance()
-Appearance1106.USE = "model:blinn3SG24"
+Appearance1106.USE = "model_blinn3SG24"
 
 Shape1105.appearance = Appearance1106
 IndexedFaceSet1107 = x3d.IndexedFaceSet()

@@ -179,10 +179,10 @@ class InteractiveAnariRenderer:
         self._find_scene_elements(self.scene_node)
         if not self.viewpoint_node: self.viewpoint_node = next((n for n in self.def_map.values() if isinstance(n, x3d.Viewpoint)), None)
         if self.viewpoint_node and hasattr(self.viewpoint_node, 'position'):
-            pos, center = self.viewpoint_node.position, getattr(self.viewpoint_node, 'centerOfRotation', (0, 1.0, 0))
-            self.initial_camera_pos, self.initial_camera_at = (pos[0], pos[1], -pos[2]), center
+            pos, center = self.viewpoint_node.position, getattr(self.viewpoint_node, 'centerOfRotation', (0, 0.0, 0))
+            self.initial_camera_pos, self.initial_camera_at = (pos[0], pos[1], pos[2]), center
         else:
-            self.initial_camera_pos, self.initial_camera_at = (0, 1.2, 4.0), (0, 1.0, 0)
+            self.initial_camera_pos, self.initial_camera_at = (0, 0.0, 4.0), (0, 0.0, 4.0)
         for interp in self.interpolators.values():
             if hasattr(interp, 'keyValue') and isinstance(interp, x3d.OrientationInterpolator):
                 interp.quaternionValue = [quat_from_axis_angle(aa[:3], aa[3]) for aa in np.array(interp.keyValue).reshape(-1, 4)]
@@ -350,6 +350,8 @@ class InteractiveAnariRenderer:
                     print(f"Warning: Could not load texture from '{texture_url}'. Reason: {e}")
                     continue
         if img:
+            # X3D's t=0 is the image bottom; ANARI's row 0 is v=0
+            img = img.transpose(Image.FLIP_TOP_BOTTOM)
             img_data_normalized = np.array(img, dtype=np.float32) / 255.0
 
             if map_type == 'color':
@@ -610,6 +612,8 @@ if __name__ == "__main__":
         "conan_23_Aug2025",
         "eric5",
         "JoeSkinTexcoordDisplacerKickUpdate2",
+        "JinHumanoidMinus1",
+        "JinHumanoidMinus2",
         # "walking_man_gemini3",
         # "walking_man_gemini",
         # "walking_man"
