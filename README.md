@@ -3,12 +3,13 @@ Quick start on Linux Mint 22.3
 python -m venv venv
 source venv/bin/activate
 source venv/Scripts/activate
-pip install pynari
-pip install numpy
-pip install Pillow
-pip install matplotlib
+pip install -r requirements.txt
+#pip install pynari
+#pip install numpy
+#pip install Pillow
+#pip install matplotlib
+#pip install x3d -- need version from requirements.txt
 sudo apt update && sudo apt install python3-tk
-pip install x3d
 ```
 Then:
 ```

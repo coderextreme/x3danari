@@ -561,11 +561,14 @@ if __name__ == "__main__":
     label.pack(pady=10)
 
     scene_files = [
-        "JoeDemo5JoeSkin5a",
-        "JoeSkinTexcoordDisplacerKickUpdate2",
         "conan_23_Aug2025",
         "eric5",
-        "walking_man_cc_test"
+        "JoeSkinTexcoordDisplacerKickUpdate2",
+        # "walking_man_gemini3",
+        # "walking_man_gemini",
+        # "walking_man"
+        # "walking_man_cc_test"
+        # "JoeDemo5JoeSkin5a",
     ]
 
     for name in scene_files:
