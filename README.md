@@ -1,4 +1,4 @@
-Quick start on Linux Mint 22.3
+Quick start on Linux Mint 22.3:
 ```
 python -m venv venv
 source venv/bin/activate
